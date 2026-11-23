@@ -37,7 +37,7 @@
 ## 📊 GitHub Stats
 
 <div align="center">
-  <img height="170" src="https://github-readme-stats-eight-theta.vercel.app/api?username=name-All4n&show_icons=true&locale=pt-br&hide_border=true&bg_color=1A1B27&title_color=7AA2F7&text_color=C0CAF5&icon_color=BB9AF7" alt="Estatisticas do GitHub"/>
+  <img height="170" src="https://github-readme-stats.vercel.app/api?username=name-All4n&show_icons=true&locale=pt-br&hide_border=true&bg_color=1A1B27&title_color=7AA2F7&text_color=C0CAF5&icon_color=BB9AF7" alt="Estatisticas do GitHub"/>
 </div>
 
 <div align="center">
