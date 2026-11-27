@@ -14,8 +14,10 @@
 
 ## 🧑‍💻 Sobre mim
 
-- 🎓 Estudante de **Ciência da Computação** na **UFAL**
-- 💻 Foco em **back-end**
+- Estudante de **Ciência da Computação** na **UFAL**
+- Foco em **back-end**
+- Instrutor do **CID** (Centro de Inclusão digital) da **UFAL Campus Arapiraca**
+- Pesquisador externo numa pesquisa a respeito da reforma do novo ensino médio em todo o nordeste, realizada na **UFRN**
 
 ---
 
